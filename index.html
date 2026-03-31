@@ -1,0 +1,164 @@
+<!-- HONT.NG Real Estate Marketplace - Homepage -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="HONT.NG" />
+    <link rel="shortcut icon" href="favicon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="fonts/icomoon/style.css" />
+    <link rel="stylesheet" href="fonts/flaticon/font/flaticon.css" />
+
+    <link rel="stylesheet" href="css/tiny-slider.css" />
+    <link rel="stylesheet" href="css/aos.css" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <title>HONT.NG - Real Estate Marketplace Nigeria</title>
+  </head>
+  <body>
+    <div class="site-mobile-menu site-navbar-target">
+      <div class="site-mobile-menu-header">
+        <div class="site-mobile-menu-close">
+          <span class="icofont-close js-menu-toggle"></span>
+        </div>
+      </div>
+      <div class="site-mobile-menu-body"></div>
+    </div>
+
+    <nav class="site-nav">
+      <div class="container">
+        <div class="menu-bg-wrap">
+          <div class="site-navigation">
+            <a href="index.html" class="logo m-0 float-start">HONT.NG</a>
+
+            <ul class="site-menu float-end">
+              <li class="active"><a href="index.html">Home</a></li>
+              <li><a href="properties.html">Properties</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+
+            <a href="#" class="burger light me-auto float-end mt-1 site-menu-toggle js-menu-toggle d-inline-block d-lg-none">
+              <span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-slide">
+        <div class="img overlay" style="background-image: url('images/hero_bg_3.jpg')"></div>
+        <div class="img overlay" style="background-image: url('images/hero_bg_2.jpg')"></div>
+        <div class="img overlay" style="background-image: url('images/hero_bg_1.jpg')"></div>
+      </div>
+
+      <div class="container">
+        <div class="row justify-content-center align-items-center">
+          <div class="col-lg-9 text-center">
+            <h1 class="heading" data-aos="fade-up">
+              Find Your Dream Space Across Nigeria
+            </h1>
+            <form action="#" class="narrow-w form-search d-flex align-items-stretch mb-3" data-aos="fade-up" data-aos-delay="200">
+              <input type="text" class="form-control px-4" placeholder="Search by city or state (e.g. Lagos, Abuja, Port Harcourt)" />
+              <button type="submit" class="btn btn-primary">Search</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <div class="row mb-5 align-items-center">
+          <div class="col-lg-6">
+            <h2 class="font-weight-bold text-primary heading">Popular Properties</h2>
+          </div>
+          <div class="col-lg-6 text-lg-end">
+            <p>
+              <a href="properties.html" class="btn btn-primary text-white py-3 px-4">View all properties</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-12">
+            <div class="property-slider-wrap">
+              <div class="property-slider">
+                <!-- Your existing properties remain here. Only the surrounding sections were cleaned. -->
+                <!-- You can keep or update the property items as you like -->
+
+                <div class="property-item">
+                  <a href="property-single.html" class="img">
+                    <img src="images/img_1.jpg.jpeg" alt="Image" class="img-fluid" />
+                  </a>
+                  <div class="property-content">
+                    <div class="price mb-2"><span>₦80,000,000</span></div>
+                    <div>
+                      <span class="d-block mb-2 text-black-50">30 Chief Milli Street, GRA Phase 2</span>
+                      <span class="city d-block mb-3">Port Harcourt, Rivers State</span>
+                      <div class="specs d-flex mb-4">
+                        <span class="d-block d-flex align-items-center me-3">
+                          <span class="icon-bed me-2"></span><span class="caption">4 beds</span>
+                        </span>
+                        <span class="d-block d-flex align-items-center">
+                          <span class="icon-bath me-2"></span><span class="caption">3 baths</span>
+                        </span>
+                      </div>
+                      <a href="property-single.html" class="btn btn-primary py-2 px-3">See details</a>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- You can paste more of your property items here if you want -->
+
+              </div>
+
+              <div id="property-nav" class="controls">
+                <span class="prev" data-controls="prev">Prev</span>
+                <span class="next" data-controls="next">Next</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Simple Footer -->
+    <div class="site-footer">
+      <div class="container">
+        <div class="row mt-5">
+          <div class="col-12 text-center">
+            <p>
+              Copyright &copy; 
+              <script>document.write(new Date().getFullYear());</script> 
+              HONT.NG. All Rights Reserved.
+            </p>
+            <p>Phone: 08054895201 | Email: millithegoat1@gmail.com</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Preloader -->
+    <div id="overlayer"></div>
+    <div class="loader">
+      <div class="spinner-border" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/tiny-slider.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/navbar.js"></script>
+    <script src="js/counter.js"></script>
+    <script src="js/custom.js"></script>
+  </body>
+</html>
